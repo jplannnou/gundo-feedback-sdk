@@ -1,3 +1,10 @@
+## [1.9.2](https://github.com/jplannnou/gundo-feedback-sdk/compare/v1.9.1...v1.9.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** sube brace-expansion, cross-spawn y js-yaml a versiones parcheadas ([#20](https://github.com/jplannnou/gundo-feedback-sdk/issues/20)) ([181d7ee](https://github.com/jplannnou/gundo-feedback-sdk/commit/181d7eeb07e276bd4acc1198cd4ee70f06b98987))
+
 ## [1.9.1](https://github.com/jplannnou/gundo-feedback-sdk/compare/v1.9.0...v1.9.1) (2026-09-03)
 
 
